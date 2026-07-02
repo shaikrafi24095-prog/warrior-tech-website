@@ -1,0 +1,367 @@
+.careerPage {
+  --green: #00a651;
+  --green-dark: #008a43;
+  --green-soft: #e8f8ef;
+  --gray-bg: #f5f6f8;
+  --gray-border: #d9dee5;
+  --dark: #111827;
+  --text: #374151;
+  --muted: #6b7280;
+  --white: #ffffff;
+
+  --h1: 42px;
+  --h2: 32px;
+  --h3: 22px;
+  --body: 16px;
+  --small: 13px;
+
+  min-height: 100vh;
+  background: var(--gray-bg);
+  color: var(--text);
+  font-family: Inter, Arial, sans-serif;
+}
+
+.careerPage * {
+  box-sizing: border-box;
+}
+
+.careerPage,
+.careerPage button,
+.careerPage input,
+.careerPage select {
+  font-family: Inter, Arial, sans-serif;
+  font-size: var(--body);
+}
+
+.careerHero {
+  padding: 80px 8%;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.95), rgba(232, 248, 239, 0.9)),
+    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1800");
+  background-size: cover;
+  background-position: center;
+}
+
+.careerBadge {
+  display: inline-block;
+  color: var(--green);
+  font-weight: 900;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-size: var(--small);
+  margin-bottom: 16px;
+}
+
+.careerHero h1 {
+  max-width: 850px;
+  font-size: var(--h1);
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: var(--dark);
+  margin-bottom: 16px;
+}
+
+.careerHero h1 span {
+  color: var(--green);
+}
+
+.careerHero p {
+  max-width: 720px;
+  font-size: var(--body);
+  line-height: 1.8;
+  color: var(--text);
+}
+
+.careerPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.careerPills span {
+  background: var(--white);
+  color: var(--text);
+  border: 1px solid var(--gray-border);
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.filterWrapper {
+  padding: 55px 8% 0;
+  background: var(--white);
+}
+
+.filterBox {
+  background: var(--white);
+  border: 1px solid var(--gray-border);
+  border-radius: 26px;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: 1.8fr 0.6fr 0.6fr;
+  gap: 16px;
+  box-shadow: 0 14px 34px rgba(17, 24, 39, 0.06);
+}
+
+.searchBox {
+  height: 58px;
+  border: 1px solid var(--gray-border);
+  border-radius: 16px;
+  padding: 0 18px;
+  background: #f9fafb;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.searchBox span {
+  color: var(--green);
+  font-size: 26px;
+}
+
+.searchBox input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+}
+
+.filterBox select {
+  height: 58px;
+  border: 1px solid var(--gray-border);
+  border-radius: 16px;
+  padding: 0 16px;
+  background: #f9fafb;
+  color: var(--dark);
+  outline: none;
+}
+
+.openingsSection {
+  padding: 65px 8% 55px;
+  background: var(--gray-bg);
+}
+
+.openingsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 30px;
+}
+
+.openingsHeader p {
+  color: var(--green);
+  font-size: var(--small);
+  font-weight: 900;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.openingsHeader h2 {
+  font-size: var(--h2);
+  line-height: 1.2;
+  font-weight: 800;
+  color: var(--dark);
+  letter-spacing: -1px;
+}
+
+.openingsHeader > span {
+  color: var(--muted);
+  font-size: var(--body);
+  font-weight: 800;
+}
+
+.jobsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.jobCard {
+  background: var(--white);
+  border: 1px solid var(--gray-border);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 14px 34px rgba(17, 24, 39, 0.06);
+  transition: 0.3s ease;
+}
+
+.jobCard:hover {
+  transform: translateY(-5px);
+}
+
+.jobTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.jobTop h3 {
+  color: var(--dark);
+  font-size: var(--h3);
+  line-height: 1.25;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.jobTop p {
+  color: var(--muted);
+  font-size: var(--body);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.jobTop > span {
+  background: var(--green-soft);
+  color: var(--green);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: var(--small);
+  font-weight: 900;
+  height: fit-content;
+  white-space: nowrap;
+}
+
+.jobDesc {
+  color: var(--text);
+  font-size: var(--body);
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.jobMeta,
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.jobMeta span,
+.skills span {
+  background: var(--gray-bg);
+  color: var(--green);
+  border: 1px solid var(--gray-border);
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-weight: 800;
+  font-size: var(--small);
+}
+
+.jobCard button {
+  background: var(--green);
+  color: var(--white);
+  border: none;
+  border-radius: 999px;
+  padding: 14px 26px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.jobCard button:hover {
+  background: var(--green-dark);
+}
+
+.noJobs {
+  grid-column: 1 / -1;
+  background: var(--white);
+  border: 1px solid var(--gray-border);
+  border-radius: 24px;
+  padding: 45px;
+  text-align: center;
+}
+
+.noJobs h3 {
+  color: var(--green);
+  font-size: var(--h3);
+  margin-bottom: 10px;
+}
+
+.noJobs p {
+  color: var(--muted);
+  font-size: var(--body);
+}
+
+.resumeCallout {
+  margin: 0 8% 90px;
+  padding: 42px 28px;
+  background: var(--white);
+  border: 1px solid rgba(0, 166, 81, 0.22);
+  border-radius: 28px;
+  text-align: center;
+  box-shadow: 0 14px 34px rgba(17, 24, 39, 0.06);
+}
+
+.resumeCallout h2 {
+  color: var(--dark);
+  font-size: var(--h2);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin-bottom: 14px;
+}
+
+.resumeCallout p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: var(--text);
+  font-size: var(--body);
+  line-height: 1.8;
+}
+
+.resumeCallout a {
+  color: var(--green);
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.resumeCallout a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1100px) {
+  .filterBox,
+  .jobsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .careerPage {
+    --h1: 32px;
+    --h2: 26px;
+    --h3: 20px;
+  }
+
+  .careerHero,
+  .filterWrapper,
+  .openingsSection {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .careerHero {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .careerPills span {
+    font-size: 14px;
+  }
+
+  .openingsHeader {
+    flex-direction: column;
+    align-items: start;
+    gap: 14px;
+  }
+
+  .resumeCallout {
+    margin-left: 6%;
+    margin-right: 6%;
+  }
+}
